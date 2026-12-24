@@ -55,7 +55,6 @@ Kids often get nervous, rush, or give up after one mistake at chess tournaments.
 
 - **Claude (Anthropic)** helped build this app. Claude wrote and changed code for the color themes, the chess piece images, the mood check-in, the mood-based questions and nudges, the AI Coach connection, and the puzzle explanations and coaching messages. Claude also used a chess rules checker (chess.js) to test every puzzle and replaced the ones whose answers didn't work.
 - **My part:** I came up with the idea and decided how the app should respond to each mood and mistake (for example, the 3-second rule and the breathing break after two misses). I also wrote the example messages that the rest are based on, and tested the app.
-- `[Add anything else here, such as other AI tools you used or parts you coded yourself.]`
 
 ---
 
